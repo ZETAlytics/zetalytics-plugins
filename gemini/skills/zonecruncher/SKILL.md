@@ -27,6 +27,16 @@ or append caveats such as "records beyond the cap were not retrieved" or
 give five examples without a coverage disclaimer. Never imply that a capped
 response contains every matching record.
 
+When more results are available than shown, include a copyable download command
+and ask "Would you like me to get the remaining results for you?" This applies
+to ordinary capped responses as well as large-result previews; do not wait for
+the user to ask for the command. Skip this follow-up when the user explicitly
+requested only a fixed number of examples. Distinguish records already fetched
+but not shown from matches not yet fetched. For example: "4,371 matching MX
+records; 300 returned. Here are 10 examples." Then show the command and the
+retrieval offer. Include a supported token estimate when available, never an
+invented estimate. Follow the download and approval rules below.
+
 IP-based passive DNS, nameserver glue, PTR, and qname-monitor lookups exclude
 configured domains and their subdomains by default, including historical queries.
 When a result reports filtering, tell the user and ask exactly: “Would you like
@@ -171,8 +181,8 @@ excerpt: do not describe its lines as complete records. Unknown counts are not z
 Preserve any filtering notice: upstream totals can include excluded domains.
 
 Follow with one short choice, for example:
-"Loading these records would use approximately 210,000 tokens. Load them,
-narrow the search, or download a file?"
+"Loading these records would use approximately 210,000 tokens.
+Would you like me to get them for you?"
 Use the actual `estimated_tokens`; it estimates the saved result, not necessarily
 every upstream match. Do not say "all records" if the saved result is capped or
 filtered. `preview_estimated_tokens` is an estimate of the preview text, not the
@@ -183,8 +193,16 @@ or approval process. Wait for explicit approval before calling
 do not retrieve if declined. Do not automatically retry, split queries, or
 download to bypass the choice. This notice is not a tool failure to report.
 
-Offer the download option briefly; provide the command when the user chooses it.
-Download commands rerun the direct API query, so results may differ.
+Show the download command alongside the preview and retrieval offer. Use the
+supplied `download_command` when available. Otherwise, verify the direct API
+endpoint, method, and parameters from available API documentation before
+constructing a command; never invent a URL or pagination parameter. Preserve
+the target and filters. For an ordinary capped query, request the reported total
+using the supported size parameter when possible. Account/API limits still
+apply: do not label a capped command as fetching all matches. If no verified
+download command is available, say so briefly and still offer MCP retrieval.
+Download commands rerun the direct API query, so results may differ; a larger
+query can repeat records already shown rather than return only the remainder.
 For IP DNS queries, these direct downloads include the filtered domains and
 retain the original result limit; tell the user this when offering the command.
 Set `ZETALYTICS_API_TOKEN` locally when required, never in chat. Download or analyze

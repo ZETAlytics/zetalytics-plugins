@@ -1,7 +1,7 @@
 {
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "zonecruncher",
-  "version": "0.4.3",
+  "version": "0.4.4",
   "description": "Query 2 trillion + ZETAlytics passive DNS: historical domain, IP and nameserver records",
   "author": {
     "name": "ZETALytics"
