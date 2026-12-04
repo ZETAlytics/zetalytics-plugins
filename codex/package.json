@@ -1,0 +1,17 @@
+{
+  "name": "zonecruncher-codex-plugin",
+  "version": "0.4.2",
+  "private": true,
+  "type": "module",
+  "description": "Query 2 trillion + ZETAlytics passive DNS: historical domain, IP and nameserver records",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test",
+    "check": "npm test"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/sdk": "1.31.0"
+  }
+}

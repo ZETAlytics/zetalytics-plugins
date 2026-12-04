@@ -1,0 +1,41 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "zonecruncher",
+  "version": "0.4.2",
+  "description": "Query 2 trillion + ZETAlytics passive DNS: historical domain, IP and nameserver records",
+  "author": {
+    "name": "ZETALytics"
+  },
+  "homepage": "https://zetalytics.com",
+  "keywords": [
+    "zonecruncher",
+    "dns",
+    "ip",
+    "mcp",
+    "zetalytics",
+    "pdns"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "ZETALytics",
+        "shortDescription": "Search DNS, IP and certificate intelligence",
+        "developerName": "ZETALytics",
+        "category": "Developer Tools",
+        "capabilities": [
+          "Read"
+        ],
+        "websiteURL": "https://zetalytics.com",
+        "defaultPrompt": [
+          "What domains use MX server smtp.catchmail.io?",
+          "Are there any tor exit nodes on IP 37.48.120.196?"
+        ],
+        "composerIcon": "./assets/zetalytics-icon.png",
+        "logo": "./assets/zetalytics-icon.png"
+      }
+    },
+    "com.zonecruncher.generated": {
+      "$comment": "DONT EDIT THIS FILE IT IS OVERWRITTEN BY mcp/plugins/shared/manifest.json"
+    }
+  }
+}

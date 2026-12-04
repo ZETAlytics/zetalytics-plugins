@@ -1,0 +1,29 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "zonecruncher",
+  "version": "0.4.2",
+  "description": "Query 2 trillion + ZETAlytics passive DNS: historical domain, IP and nameserver records",
+  "author": {
+    "name": "ZETALytics"
+  },
+  "homepage": "https://zetalytics.com",
+  "keywords": [
+    "zonecruncher",
+    "dns",
+    "ip",
+    "mcp",
+    "zetalytics",
+    "pdns"
+  ],
+  "displayName": "ZETALytics",
+  "logo": "assets/zetalytics-icon.png",
+  "suggestedPrompts": [
+    "What domains use MX server smtp.catchmail.io?",
+    "Are there any tor exit nodes on IP 37.48.120.196?"
+  ],
+  "extensions": {
+    "com.zonecruncher.generated": {
+      "$comment": "DONT EDIT THIS FILE IT IS OVERWRITTEN BY mcp/plugins/shared/manifest.json"
+    }
+  }
+}

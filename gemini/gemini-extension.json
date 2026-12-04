@@ -1,0 +1,22 @@
+{
+  "$comment": "DONT EDIT THIS FILE IT IS OVERWRITTEN BY mcp/plugins/shared/manifest.json",
+  "name": "zonecruncher",
+  "version": "0.4.2",
+  "description": "Query 2 trillion + ZETAlytics passive DNS: historical domain, IP and nameserver records",
+  "settings": [
+    {
+      "name": "ZoneCruncher API token",
+      "description": "Your ZoneCruncher API token, sent to http://100.121.80.53:8080/mcp for authentication.",
+      "envVar": "ZONECRUNCHER_API_TOKEN",
+      "sensitive": true
+    }
+  ],
+  "mcpServers": {
+    "zonecruncher": {
+      "httpUrl": "http://100.121.80.53:8080/mcp",
+      "headers": {
+        "Authorization": "Bearer ${ZONECRUNCHER_API_TOKEN}"
+      }
+    }
+  }
+}
