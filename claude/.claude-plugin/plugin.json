@@ -1,7 +1,7 @@
 {
   "$comment": "DONT EDIT THIS FILE IT IS OVERWRITTEN BY mcp/plugins/shared/manifest.json",
   "name": "zonecruncher",
-  "version": "0.4.2",
+  "version": "0.4.3",
   "description": "Query 2 trillion + ZETAlytics passive DNS: historical domain, IP and nameserver records",
   "author": {
     "name": "ZETALytics"
