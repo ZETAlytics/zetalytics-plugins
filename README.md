@@ -18,6 +18,7 @@ desktop Plugins directory, then complete sign-in. See [Codex setup](codex/README
 - [Claude](claude/README.md) — the repository includes a root Claude marketplace.
 - [Gemini](gemini/README.md)
 - [Antigravity](antigravity/README.md)
+- [Perplexity Computer](perplexity/README.md)
 
 These packages connect to the hosted MCP server. They contain no credentials
 and do not run a local MCP server.
