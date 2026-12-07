@@ -1,7 +1,7 @@
 {
   "$comment": "DONT EDIT THIS FILE IT IS OVERWRITTEN BY mcp/plugins/shared/manifest.json",
   "name": "zetalytics",
-  "version": "0.6.0",
+  "version": "0.6.1",
   "description": "Query 2 trillion + ZETAlytics passive DNS: historical domain, IP and nameserver records",
   "author": {
     "name": "ZETALytics"

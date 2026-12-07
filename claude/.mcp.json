@@ -4,7 +4,8 @@
       "type": "http",
       "url": "https://zonecruncher.com/mcp",
       "oauth": {
-        "authServerMetadataUrl": "https://zonecruncher.com/mcp/.well-known/openid-configuration"
+        "authServerMetadataUrl": "https://zonecruncher.com/mcp/.well-known/openid-configuration",
+        "scopes": "zonecruncher.read"
       }
     }
   }

@@ -4,39 +4,34 @@
 
 Connects Claude Code to `https://zonecruncher.com/mcp` over Streamable HTTP with OAuth. The plugin contains connection settings and metadata; it requires no local server, Node.js, npm or environment variable.
 
-Version 0.2.2 explicitly sets OAuth metadata to
-`https://zonecruncher.com/mcp/.well-known/openid-configuration`. This tells Claude
-to use the advertised `/mcp/reg` registration endpoint instead of relying on
-discovery at the website root. Use a current Claude Code version that supports
-`oauth.authServerMetadataUrl`.
+ZoneCruncher sign-in has been confirmed in the Claude desktop app.
 
-## Install and connect
+## Install and connect from the Claude Code CLI
 
-From the main `mcp/` directory, register this plugin's marketplace and install it:
+Use a current version of Claude Code and have your Zetalytics API token ready.
+Run these commands in a terminal to install from the public marketplace.
 
 ```sh
-claude plugin marketplace add ./plugins/claude
-claude plugin install zetalytics@zonecruncher
+claude plugin marketplace add ZETAlytics/zetalytics-plugins
+claude plugin install zetalytics@zetalytics
 ```
 
-Sign in with Zetalytics:
+1. Start a new session with `claude`. Run `/mcp`, select the ZoneCruncher server under Zetalytics, and choose **Authenticate**.
+2. Enter your Zetalytics API token on the ZoneCruncher sign-in page in your browser.
+3. Return to Claude Code and run `/mcp` to check that the server is connected. Try asking “Use ZoneCruncher to look up historical DNS records for example.com.”
+
+## Troubleshoot Claude Code CLI sign-in
+
+If sign-in returns `invalid_scope` and names `openid`, the client requested an identity scope that the connection rejects. Plugin versions starting with 0.6.1 explicitly request the MCP resource scope `zonecruncher.read`. Use a Claude Code version that supports [restricting OAuth scopes](https://code.claude.com/docs/en/mcp#restrict-oauth-scopes).
+
+Once the updated plugin is available in the public marketplace, refresh your installation.
 
 ```sh
-claude mcp login 'plugin:zetalytics:zonecruncher'
+claude plugin marketplace update zetalytics
+claude plugin update zetalytics@zetalytics
 ```
 
-Claude Code opens the ZoneCruncher login page. Enter your Zetalytics API token there; ZoneCruncher exchanges it for separate OAuth credentials, which Claude Code stores and refreshes securely. Your Zetalytics token is not placed in the plugin or sent to Claude.
-
-You can also start Claude Code, run `/mcp`, select the Zetalytics plugin server, and choose **Authenticate**.
-
-To update an existing installation:
-
-```sh
-claude plugin marketplace update zonecruncher
-claude plugin update zetalytics@zonecruncher
-```
-
-Start a new Claude Code session, or run `/reload-plugins`, then use `/mcp` to check the connection and available tools.
+Start a new Claude Code session and repeat the authentication steps above.
 
 If an earlier login tried `/register` and failed with HTTP 404, update to this
 plugin version, then clear the old authentication and sign in again:
@@ -53,9 +48,7 @@ Available tools, access and account limits are controlled by the hosted server. 
 
 ## Local development
 
-Listing metadata and the icon are generated from `mcp/plugins/shared/`.
-Edit those shared sources, then run `node plugins/build.mjs` from `mcp/`.
-See `mcp/plugins/README.md` for the build and GitHub Actions artifact workflow.
+The Build plugins GitHub Action generates listing metadata and the icon from `mcp/plugins/shared/`.
 
 To load the plugin for one session without installing it, run from the main `mcp/` directory:
 
@@ -71,6 +64,6 @@ claude plugin validate ./plugins/claude
 
 `.claude-plugin/plugin.json` declares the plugin, `.mcp.json` is automatically loaded from the plugin root, and `.claude-plugin/marketplace.json` lists this directory as its plugin source. Users of a built package do not need to run a build.
 
-To distribute it independently, publish this directory as the root of its own Git repository. Users can add that repository with `claude plugin marketplace add <repository-url>`, install `zetalytics@zonecruncher`, and complete OAuth sign-in. Creating these files does not publish the plugin or deploy the server.
+To test the provider-local marketplace from the main `mcp/` directory, run `claude plugin marketplace add ./plugins/claude` and `claude plugin install zetalytics@zonecruncher`.
 
 See the official [plugin manifest reference](https://code.claude.com/docs/en/plugins-reference), [MCP connection documentation](https://code.claude.com/docs/en/mcp) and [marketplace guide](https://code.claude.com/docs/en/plugin-marketplaces).
