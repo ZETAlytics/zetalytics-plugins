@@ -5,7 +5,7 @@
   },
   "plugins": [
     {
-      "name": "zonecruncher",
+      "name": "zetalytics",
       "source": "./claude",
       "description": "Query 2 trillion + ZETAlytics passive DNS: historical domain, IP and nameserver records"
     }

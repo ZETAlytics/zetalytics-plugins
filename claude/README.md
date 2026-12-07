@@ -1,4 +1,4 @@
-# ZoneCruncher for Claude Code
+# Zetalytics for Claude Code
 
 ![ZETAlytics](assets/zetalytics-icon.png)
 
@@ -16,24 +16,24 @@ From the main `mcp/` directory, register this plugin's marketplace and install i
 
 ```sh
 claude plugin marketplace add ./plugins/claude
-claude plugin install zonecruncher@zonecruncher
+claude plugin install zetalytics@zonecruncher
 ```
 
 Sign in with Zetalytics:
 
 ```sh
-claude mcp login 'plugin:zonecruncher:zonecruncher'
+claude mcp login 'plugin:zetalytics:zonecruncher'
 ```
 
 Claude Code opens the ZoneCruncher login page. Enter your Zetalytics API token there; ZoneCruncher exchanges it for separate OAuth credentials, which Claude Code stores and refreshes securely. Your Zetalytics token is not placed in the plugin or sent to Claude.
 
-You can also start Claude Code, run `/mcp`, select the ZoneCruncher plugin server, and choose **Authenticate**.
+You can also start Claude Code, run `/mcp`, select the Zetalytics plugin server, and choose **Authenticate**.
 
 To update an existing installation:
 
 ```sh
 claude plugin marketplace update zonecruncher
-claude plugin update zonecruncher@zonecruncher
+claude plugin update zetalytics@zonecruncher
 ```
 
 Start a new Claude Code session, or run `/reload-plugins`, then use `/mcp` to check the connection and available tools.
@@ -42,8 +42,8 @@ If an earlier login tried `/register` and failed with HTTP 404, update to this
 plugin version, then clear the old authentication and sign in again:
 
 ```sh
-claude mcp logout 'plugin:zonecruncher:zonecruncher'
-claude mcp login 'plugin:zonecruncher:zonecruncher'
+claude mcp logout 'plugin:zetalytics:zonecruncher'
+claude mcp login 'plugin:zetalytics:zonecruncher'
 ```
 
 For a local marketplace, first replace or update its source directory with the
@@ -71,6 +71,6 @@ claude plugin validate ./plugins/claude
 
 `.claude-plugin/plugin.json` declares the plugin, `.mcp.json` is automatically loaded from the plugin root, and `.claude-plugin/marketplace.json` lists this directory as its plugin source. Users of a built package do not need to run a build.
 
-To distribute it independently, publish this directory as the root of its own Git repository. Users can add that repository with `claude plugin marketplace add <repository-url>`, install `zonecruncher@zonecruncher`, and complete OAuth sign-in. Creating these files does not publish the plugin or deploy the server.
+To distribute it independently, publish this directory as the root of its own Git repository. Users can add that repository with `claude plugin marketplace add <repository-url>`, install `zetalytics@zonecruncher`, and complete OAuth sign-in. Creating these files does not publish the plugin or deploy the server.
 
 See the official [plugin manifest reference](https://code.claude.com/docs/en/plugins-reference), [MCP connection documentation](https://code.claude.com/docs/en/mcp) and [marketplace guide](https://code.claude.com/docs/en/plugin-marketplaces).

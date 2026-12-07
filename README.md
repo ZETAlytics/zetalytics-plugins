@@ -1,4 +1,4 @@
-# ZETALytics plugins
+# Zetalytics plugins
 
 Query 2 trillion + ZETAlytics passive DNS: historical domain, IP and nameserver records
 
@@ -10,8 +10,10 @@ Add this repository as a marketplace:
 codex plugin marketplace add ZETAlytics/zetalytics-plugins
 ```
 
-Install the ZoneCruncher plugin from the **ZETALytics** marketplace in the
+Install the Zetalytics plugin from the **Zetalytics** marketplace in the
 desktop Plugins directory, then complete sign-in. See [Codex setup](codex/README.md).
+
+If you installed the older `zonecruncher` plugin, install `zetalytics` from the refreshed marketplace and reconnect when prompted.
 
 ## Other clients
 

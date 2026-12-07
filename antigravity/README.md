@@ -1,4 +1,4 @@
-# ZoneCruncher for Google Antigravity
+# Zetalytics for Google Antigravity
 
 ![ZETALytics](assets/zetalytics-icon.png)
 

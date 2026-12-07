@@ -1,4 +1,4 @@
-# ZoneCruncher for Perplexity Computer
+# Zetalytics for Perplexity Computer
 
 Use ZETALytics passive DNS, IP and certificate data in Perplexity Computer with your ZETALytics account.
 

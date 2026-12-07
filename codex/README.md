@@ -1,4 +1,4 @@
-# ZoneCruncher for Codex
+# Zetalytics for Codex
 
 ![ZETAlytics](assets/zetalytics-icon.png)
 
@@ -16,15 +16,15 @@ Add this directory's marketplace:
 codex plugin marketplace add .
 ```
 
-Install ZoneCruncher from the `zonecruncher` marketplace in Codex's Plugins directory. Its `ON_INSTALL` policy automatically opens the Zetalytics sign-in page, where you enter your Zetalytics API token. The MCP server exchanges it for separate OAuth credentials; Codex never receives the Zetalytics token.
+Install Zetalytics from the `zonecruncher` marketplace in Codex's Plugins directory. Its `ON_INSTALL` policy automatically opens the Zetalytics sign-in page, where you enter your Zetalytics API token. The MCP server exchanges it for separate OAuth credentials; Codex never receives the Zetalytics token.
 
 To replace an existing installation, remove it with the CLI, then reinstall it from the desktop Plugins directory so the install flow starts OAuth automatically:
 
 ```sh
-codex plugin remove zonecruncher@zonecruncher
+codex plugin remove zetalytics@zonecruncher
 ```
 
-`codex plugin add zonecruncher@zonecruncher` installs the package but Codex CLI 0.154.0 does not open the plugin-scoped OAuth window. Refresh or restart the desktop app if the new connection does not appear immediately.
+`codex plugin add zetalytics@zonecruncher` installs the package but Codex CLI 0.154.0 does not open the plugin-scoped OAuth window. Refresh or restart the desktop app if the new connection does not appear immediately.
 
 The hosted server controls the available tools, API access and account limits. Installing the plugin does not deploy that server or grant an API subscription. No cfwebs changes are involved.
 

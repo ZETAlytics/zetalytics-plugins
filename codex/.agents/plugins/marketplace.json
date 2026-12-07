@@ -1,11 +1,11 @@
 {
   "name": "zonecruncher",
   "interface": {
-    "displayName": "ZETALytics"
+    "displayName": "Zetalytics"
   },
   "plugins": [
     {
-      "name": "zonecruncher",
+      "name": "zetalytics",
       "source": {
         "source": "local",
         "path": "./"
