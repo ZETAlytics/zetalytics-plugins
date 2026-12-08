@@ -1,9 +1,9 @@
 ---
 name: zonecruncher
-description: Search and interpret ZoneCruncher DNS, IP, registration, certificate, and qname-monitor data. Use for ZoneCruncher lookups and investigations, including historical filters, CSV output, and large results.
+description: Search and interpret Zonecruncher DNS, IP, registration, certificate, and qname-monitor data. Use for Zonecruncher lookups and investigations, including historical filters, CSV output, and large results.
 ---
 
-# Use ZoneCruncher
+# Use Zonecruncher
 
 Inspect the available tool schemas before choosing a lookup. Tool availability,
 historical coverage, and result limits can differ by connection and account.
@@ -16,7 +16,7 @@ runtime schema: send only supported parameters and enum values.
 Answer with facts supported by the returned data. Omit speculation, routine
 disclaimers, and lists of checks or actions you did not perform, such as
 "Live DNS wasn't checked" or "not confirmed current hosting." Describe the
-evidence directly, for example "ZoneCruncher last observed this record on
+evidence directly, for example "Zonecruncher last observed this record on
 November 13, 2026." Lead with the matching record count when supplied, and
 distinguish it from the number available or shown: "83,000 matching MX records.
 Here are 10 examples." Records are not necessarily unique domains. Never invent

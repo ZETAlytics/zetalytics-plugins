@@ -1,29 +1,29 @@
-# Zetalytics for Google Antigravity
+# ZETALytics for Google Antigravity
 
 ![ZETALytics](assets/zetalytics-icon.png)
 
 Connect to `https://zonecruncher.com/mcp` using Streamable HTTP and OAuth.
 The plugin runs no local server and requires no API token in its files.
 
-## Install and connect
+## Install and connect from the Antigravity CLI
 
-From the repository's `mcp/` directory, using the Antigravity CLI:
+The plugin also works in the Antigravity desktop app. Its installation menus can vary by version, so this guide uses the CLI.
+
+With Git and the Antigravity CLI (`agy`) installed, run this command from any directory:
 
 ```sh
-agy plugin install ./plugins/antigravity
-agy plugin list
+agy plugin install https://github.com/ZETAlytics/zetalytics-plugins/tree/main/antigravity
 ```
 
-For a downloaded GitHub Actions artifact, extract `zonecruncher-antigravity`
-and install its extracted directory instead.
+Run `agy plugin list` to confirm that `zetalytics` is enabled.
 
-Complete the browser sign-in when prompted, entering your Zetalytics token on
-the ZoneCruncher sign-in page. If needed, open **Customizations → Installed →
-MCP Servers** in Antigravity and select **Authenticate** for the ZoneCruncher
-server. Follow Antigravity's authorization-code prompt if shown. Antigravity
-discovers OAuth registration from the server; no manual client ID is required.
+### Sign in
 
-Open a new session and try a starter prompt from the plugin's detail page.
+1. Start the Antigravity CLI with `agy`.
+2. Open `/plugin`, expand **ZETALytics** under **Installed**, and choose **Sign in**.
+3. Enter your ZETALytics API token on the Zonecruncher sign-in page. Follow the CLI's authorization-code prompt if shown.
+
+In a CLI session, ask “Use Zonecruncher to look up historical DNS records for example.com.”
 Available tools and data depend on your token's access.
 
 ## Development

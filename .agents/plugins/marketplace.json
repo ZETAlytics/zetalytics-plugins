@@ -1,7 +1,7 @@
 {
   "name": "zetalytics",
   "interface": {
-    "displayName": "Zetalytics"
+    "displayName": "ZETALytics"
   },
   "plugins": [
     {

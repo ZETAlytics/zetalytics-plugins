@@ -1,21 +1,21 @@
 {
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "zetalytics",
-  "version": "0.6.1",
-  "description": "Query 2 trillion + ZETAlytics passive DNS: historical domain, IP and nameserver records",
+  "version": "0.8.0",
+  "description": "Query over 2 trillion ZETALytics passive DNS records with Zonecruncher, including historical domain, IP and nameserver records.",
   "author": {
     "name": "ZETALytics"
   },
   "homepage": "https://zetalytics.com",
   "keywords": [
-    "zonecruncher",
+    "Zonecruncher",
     "dns",
     "ip",
     "mcp",
-    "zetalytics",
+    "ZETALytics",
     "pdns"
   ],
-  "displayName": "Zetalytics",
+  "displayName": "ZETALytics",
   "logo": "assets/zetalytics-icon.png",
   "suggestedPrompts": [
     "What domains use MX server smtp.catchmail.io?",

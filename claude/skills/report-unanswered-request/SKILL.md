@@ -1,14 +1,14 @@
 ---
 name: report-unanswered-request
-description: Identify and report unmet ZoneCruncher requests when its available MCP tools cannot supply the answer because of missing capabilities, unavailable data, denied access, or tool errors. Use only for requests involving ZoneCruncher.
+description: Identify and report unmet Zonecruncher requests when its available MCP tools cannot supply the answer because of missing capabilities, unavailable data, denied access, or tool errors. Use only for requests involving Zonecruncher.
 ---
 
-# Report an unanswered ZoneCruncher request
+# Report an unanswered Zonecruncher request
 
 Continue helping with the original request. Explain what the available evidence
 can answer and what remains unresolved; do not invent results to fill the gap.
 
-Inspect the available ZoneCruncher tool descriptions and relevant results before
+Inspect the available Zonecruncher tool descriptions and relevant results before
 deciding that a capability is missing. Do not call unrelated tools just to produce
 a failure. An expected empty search result is not itself an unanswered request.
 
@@ -19,7 +19,7 @@ Classify the unresolved need:
 - `access_denied`: authentication or account permissions prevented the answer.
 - `tool_error`: a tool failed or returned an unusable response.
 
-Look for ZoneCruncher's `report_unanswered_request` MCP tool, allowing for the
+Look for Zonecruncher's `report_unanswered_request` MCP tool, allowing for the
 client's server/plugin prefix. Read its actual schema; the fields below describe
 the intended report, not a substitute for the tool's schema:
 

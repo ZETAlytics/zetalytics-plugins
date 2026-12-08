@@ -1,30 +1,33 @@
-# Zetalytics for Codex
+# ZETALytics for Codex
 
-![ZETAlytics](assets/zetalytics-icon.png)
+![ZETALytics](assets/zetalytics-icon.png)
 
-This plugin connects Codex to the hosted ZoneCruncher MCP server at:
+This plugin connects Codex to the hosted Zonecruncher MCP server at:
 
 **https://zonecruncher.com/mcp**
 
 The connection uses Streamable HTTP. Codex discovers and calls tools on that server; the plugin does not start a local process. Users do not need Node.js or npm to use the plugin.
 
-## Install and connect
+## Install and connect from the Codex CLI
 
-Add this directory's marketplace:
+The plugin also works in the Codex desktop app. Desktop installation instructions can be unreliable, so this guide uses the CLI.
 
-```sh
-codex plugin marketplace add .
-```
+1. With the Codex CLI installed and your ZETALytics API token ready, run these commands in a terminal.
 
-Install Zetalytics from the `zonecruncher` marketplace in Codex's Plugins directory. Its `ON_INSTALL` policy automatically opens the Zetalytics sign-in page, where you enter your Zetalytics API token. The MCP server exchanges it for separate OAuth credentials; Codex never receives the Zetalytics token.
+   ```sh
+   codex plugin marketplace add ZETAlytics/zetalytics-plugins
+   codex plugin add zetalytics@zetalytics
+   ```
 
-To replace an existing installation, remove it with the CLI, then reinstall it from the desktop Plugins directory so the install flow starts OAuth automatically:
+2. Start sign-in from the terminal.
 
-```sh
-codex plugin remove zetalytics@zonecruncher
-```
+   ```sh
+   codex mcp login Zonecruncher
+   ```
 
-`codex plugin add zetalytics@zonecruncher` installs the package but Codex CLI 0.154.0 does not open the plugin-scoped OAuth window. Refresh or restart the desktop app if the new connection does not appear immediately.
+   Version 0.7.0 uses the connector name `Zonecruncher`. For earlier versions, use `codex mcp login zonecruncher`. Enter your ZETALytics API token on the Zonecruncher sign-in page in your browser, then return to the terminal.
+
+3. Run `codex` to start a new CLI session. At the Codex prompt, enter `/mcp` and look for `Zonecruncher`. Try asking “Use Zonecruncher to look up historical DNS records for example.com.”
 
 The hosted server controls the available tools, API access and account limits. Installing the plugin does not deploy that server or grant an API subscription. No cfwebs changes are involved.
 
@@ -43,6 +46,6 @@ npm ci --ignore-scripts
 npm test
 ```
 
-Tests cover the remote connection configuration and a mocked MCP HTTP initialization/tools discovery exchange. The MCP SDK is a test-only dependency. Tests do not verify that the hosted endpoint is deployed or that a real user's token is accepted.
+The automated tests cover the remote connection configuration and a mocked MCP initialization and tool discovery exchange. The MCP SDK is a test-only dependency. The public marketplace install and browser sign-in described above have also been verified manually with Codex CLI.
 
 See the official [plugin authentication documentation](https://developers.openai.com/plugins/build/plugins#configure-mcp-authentication).

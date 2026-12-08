@@ -1,26 +1,29 @@
-# Zetalytics plugins
+# ZETALytics plugins
 
-Query 2 trillion + ZETAlytics passive DNS: historical domain, IP and nameserver records
+Query over 2 trillion ZETALytics passive DNS records with Zonecruncher, including historical domain, IP and nameserver records.
 
-## Codex
+Starting with version 0.7.0, the connector name is `Zonecruncher`. When upgrading, use this capitalization in sign-in commands and tool permissions, and reconnect if prompted. The plugin install ID is `zetalytics`.
 
-Add this repository as a marketplace:
+These plugins also work in supported desktop apps, including Claude and Codex. Desktop menus can vary by version. Perplexity uses a web import.
+
+## Codex CLI
 
 ```sh
 codex plugin marketplace add ZETAlytics/zetalytics-plugins
+codex plugin add zetalytics@zetalytics
+codex mcp login Zonecruncher
 ```
 
-Install the Zetalytics plugin from the **Zetalytics** marketplace in the
-desktop Plugins directory, then complete sign-in. See [Codex setup](codex/README.md).
+Enter your ZETALytics API token on the Zonecruncher sign-in page, then start a new session with `codex`. [Codex setup](codex/README.md)
 
 If you installed the older `zonecruncher` plugin, install `zetalytics` from the refreshed marketplace and reconnect when prompted.
 
 ## Other clients
 
 - [Claude](claude/README.md) — the repository includes a root Claude marketplace.
-- [Gemini](gemini/README.md)
+- [Gemini CLI](gemini/README.md) — run `gemini extensions install https://github.com/ZETAlytics/zetalytics-plugins` in your terminal.
 - [Antigravity](antigravity/README.md)
-- [Perplexity Computer](perplexity/README.md)
+- [Perplexity](perplexity/README.md)
 
 These packages connect to the hosted MCP server. They contain no credentials
 and do not run a local MCP server.
