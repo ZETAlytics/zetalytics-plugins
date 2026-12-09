@@ -1,14 +1,14 @@
 {
   "name": "zetalytics",
   "owner": {
-    "name": "ZETALytics"
+    "name": "ZETAlytics"
   },
   "plugins": [
     {
       "name": "zetalytics",
       "source": "./claude",
-      "description": "Query over 2 trillion ZETALytics passive DNS records with Zonecruncher, including historical domain, IP and nameserver records.",
-      "displayName": "ZETALytics"
+      "description": "Query over 2 trillion ZETAlytics passive DNS records with Zonecruncher, including historical domain, IP and nameserver records.",
+      "displayName": "ZETAlytics"
     }
   ]
 }

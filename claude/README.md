@@ -1,6 +1,6 @@
-# ZETALytics for Claude Code
+# ZETAlytics for Claude Code
 
-![ZETALytics](assets/zetalytics-icon.png)
+![ZETAlytics](assets/zetalytics-icon.png)
 
 Connects Claude Code to `https://zonecruncher.com/mcp` over Streamable HTTP with OAuth. The plugin contains connection settings and metadata; it requires no local server, Node.js, npm or environment variable.
 
@@ -8,7 +8,7 @@ The plugin also works in Claude Desktop. Its installation menus can vary by vers
 
 ## Install and connect from the Claude Code CLI
 
-Use a current version of Claude Code and have your ZETALytics API token ready.
+Use a current version of Claude Code and have your ZETAlytics API token ready.
 Run these commands in a terminal to install from the public marketplace.
 
 ```sh
@@ -16,8 +16,8 @@ claude plugin marketplace add ZETAlytics/zetalytics-plugins
 claude plugin install zetalytics@zetalytics
 ```
 
-1. Start a new session with `claude`. Run `/mcp`, select the Zonecruncher server under ZETALytics, and choose **Authenticate**.
-2. Enter your ZETALytics API token on the Zonecruncher sign-in page in your browser.
+1. Start a new session with `claude`. Run `/mcp`, select the Zonecruncher server under ZETAlytics, and choose **Authenticate**.
+2. Enter your ZETAlytics API token on the Zonecruncher sign-in page in your browser.
 3. Return to Claude Code and run `/mcp` to check that the server is connected. Try asking “Use Zonecruncher to look up historical DNS records for example.com.”
 
 ## Troubleshoot Claude Code CLI sign-in
@@ -47,7 +47,7 @@ claude mcp login 'plugin:zetalytics:Zonecruncher'
 For a local marketplace, first replace or update its source directory with the
 new plugin files; marketplace refresh cannot download changes to a local folder.
 
-Available tools, access and account limits are controlled by the hosted server. Installing the plugin requires access to the Zonecruncher HTTPS endpoint and a valid ZETALytics token to complete sign-in.
+Available tools, access and account limits are controlled by the hosted server. Installing the plugin requires access to the Zonecruncher HTTPS endpoint and a valid ZETAlytics token to complete sign-in.
 
 ## Local development
 

@@ -1,6 +1,6 @@
-# ZETALytics for Codex
+# ZETAlytics for Codex
 
-![ZETALytics](assets/zetalytics-icon.png)
+![ZETAlytics](assets/zetalytics-icon.png)
 
 This plugin connects Codex to the hosted Zonecruncher MCP server at:
 
@@ -12,7 +12,7 @@ The connection uses Streamable HTTP. Codex discovers and calls tools on that ser
 
 The plugin also works in the Codex desktop app. Desktop installation instructions can be unreliable, so this guide uses the CLI.
 
-1. With the Codex CLI installed and your ZETALytics API token ready, run these commands in a terminal.
+1. With the Codex CLI installed and your ZETAlytics API token ready, run these commands in a terminal.
 
    ```sh
    codex plugin marketplace add ZETAlytics/zetalytics-plugins
@@ -25,7 +25,7 @@ The plugin also works in the Codex desktop app. Desktop installation instruction
    codex mcp login Zonecruncher
    ```
 
-   Version 0.7.0 uses the connector name `Zonecruncher`. For earlier versions, use `codex mcp login zonecruncher`. Enter your ZETALytics API token on the Zonecruncher sign-in page in your browser, then return to the terminal.
+   Version 0.7.0 uses the connector name `Zonecruncher`. For earlier versions, use `codex mcp login zonecruncher`. Enter your ZETAlytics API token on the Zonecruncher sign-in page in your browser, then return to the terminal.
 
 3. Run `codex` to start a new CLI session. At the Codex prompt, enter `/mcp` and look for `Zonecruncher`. Try asking “Use Zonecruncher to look up historical DNS records for example.com.”
 

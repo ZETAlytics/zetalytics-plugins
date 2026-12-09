@@ -1,6 +1,6 @@
-# ZETALytics for Google Antigravity
+# ZETAlytics for Google Antigravity
 
-![ZETALytics](assets/zetalytics-icon.png)
+![ZETAlytics](assets/zetalytics-icon.png)
 
 Connect to `https://zonecruncher.com/mcp` using Streamable HTTP and OAuth.
 The plugin runs no local server and requires no API token in its files.
@@ -20,8 +20,8 @@ Run `agy plugin list` to confirm that `zetalytics` is enabled.
 ### Sign in
 
 1. Start the Antigravity CLI with `agy`.
-2. Open `/plugin`, expand **ZETALytics** under **Installed**, and choose **Sign in**.
-3. Enter your ZETALytics API token on the Zonecruncher sign-in page. Follow the CLI's authorization-code prompt if shown.
+2. Open `/plugin`, expand **ZETAlytics** under **Installed**, and choose **Sign in**.
+3. Enter your ZETAlytics API token on the Zonecruncher sign-in page. Follow the CLI's authorization-code prompt if shown.
 
 In a CLI session, ask “Use Zonecruncher to look up historical DNS records for example.com.”
 Available tools and data depend on your token's access.

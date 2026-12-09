@@ -36,7 +36,7 @@ private domains/IP addresses, full conversations, raw results and stack traces.
 If removing details makes the report unhelpful, offer to let the user provide
 their own feedback instead of sending those details.
 
-Reporting sends feedback to ZETALytics support via ntfy. If the user has requested reporting or
+Reporting sends feedback to ZETAlytics support via ntfy. If the user has requested reporting or
 already opted into feedback, submit the sanitized report under the client's
 normal tool permissions. Otherwise, offer to send that summary and wait for
 permission. Respect opt-outs and denied calls.
@@ -49,4 +49,4 @@ continue with the useful answer and explain the reporting limitation briefly.
 If no reporting tool is available, do not fabricate a tool call or use email,
 chat, or another destination as a substitute. Explain the limitation and provide
 a short feedback summary the user can share if they want. This skill alone
-cannot notify ZETALytics.
+cannot notify ZETAlytics.

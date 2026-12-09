@@ -2,9 +2,9 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "zetalytics",
   "version": "0.8.0",
-  "description": "Query over 2 trillion ZETALytics passive DNS records with Zonecruncher, including historical domain, IP and nameserver records.",
+  "description": "Query over 2 trillion ZETAlytics passive DNS records with Zonecruncher, including historical domain, IP and nameserver records.",
   "author": {
-    "name": "ZETALytics"
+    "name": "ZETAlytics"
   },
   "homepage": "https://zetalytics.com",
   "keywords": [
@@ -12,7 +12,7 @@
     "dns",
     "ip",
     "mcp",
-    "ZETALytics",
+    "ZETAlytics",
     "pdns"
   ],
   "extensions": {

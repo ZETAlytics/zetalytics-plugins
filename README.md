@@ -1,6 +1,6 @@
-# ZETALytics plugins
+# ZETAlytics plugins
 
-Query over 2 trillion ZETALytics passive DNS records with Zonecruncher, including historical domain, IP and nameserver records.
+Query over 2 trillion ZETAlytics passive DNS records with Zonecruncher, including historical domain, IP and nameserver records.
 
 Starting with version 0.7.0, the connector name is `Zonecruncher`. When upgrading, use this capitalization in sign-in commands and tool permissions, and reconnect if prompted. The plugin install ID is `zetalytics`.
 
@@ -14,7 +14,7 @@ codex plugin add zetalytics@zetalytics
 codex mcp login Zonecruncher
 ```
 
-Enter your ZETALytics API token on the Zonecruncher sign-in page, then start a new session with `codex`. [Codex setup](codex/README.md)
+Enter your ZETAlytics API token on the Zonecruncher sign-in page, then start a new session with `codex`. [Codex setup](codex/README.md)
 
 If you installed the older `zonecruncher` plugin, install `zetalytics` from the refreshed marketplace and reconnect when prompted.
 

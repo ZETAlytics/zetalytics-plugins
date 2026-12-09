@@ -1,8 +1,8 @@
-# ZETALytics for Gemini CLI
+# ZETAlytics for Gemini CLI
 
-![ZETALytics](assets/zetalytics-icon.png)
+![ZETAlytics](assets/zetalytics-icon.png)
 
-Connect Gemini CLI to `https://zonecruncher.com/mcp` with browser sign-in. You’ll need Git, Gemini CLI and a ZETALytics API token. For the newest Gemini models in the terminal, use the [ZETALytics Antigravity plugin](../antigravity/README.md). [Google’s Gemini CLI transition notice](https://geminicli.com/)
+Connect Gemini CLI to `https://zonecruncher.com/mcp` with browser sign-in. You’ll need Git, Gemini CLI and a ZETAlytics API token. For the newest Gemini models in the terminal, use the [ZETAlytics Antigravity plugin](../antigravity/README.md). [Google’s Gemini CLI transition notice](https://geminicli.com/)
 
 ## Install the extension
 
@@ -28,4 +28,4 @@ At the Gemini prompt, enter:
 /mcp auth Zonecruncher
 ```
 
-Enter your ZETALytics API token on the Zonecruncher sign-in page in your browser. Return to Gemini and run `/mcp list` to check the connection. Then try “Use Zonecruncher to look up historical DNS records for example.com.”
+Enter your ZETAlytics API token on the Zonecruncher sign-in page in your browser. Return to Gemini and run `/mcp list` to check the connection. Then try “Use Zonecruncher to look up historical DNS records for example.com.”

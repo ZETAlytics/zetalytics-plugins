@@ -1,8 +1,8 @@
-# ZETALytics for Perplexity
+# ZETAlytics for Perplexity
 
-![ZETALytics](assets/zetalytics-icon.png)
+![ZETAlytics](assets/zetalytics-icon.png)
 
-Use ZETALytics passive DNS, IP and certificate data in Perplexity with your ZETALytics account.
+Use ZETAlytics passive DNS, IP and certificate data in Perplexity with your ZETAlytics account.
 
 The plugin works in the desktop app. Desktop installation menus can vary by version, so use the web import.
 
@@ -13,6 +13,6 @@ The plugin works in the desktop app. Desktop installation menus can vary by vers
    https://github.com/ZETAlytics/zetalytics-plugins/tree/main/perplexity
    ```
 
-3. Open the imported plugin, select the **Zonecruncher** connector, and enter your ZETALytics API token on the Zonecruncher sign-in page.
+3. Open the imported plugin, select the **Zonecruncher** connector, and enter your ZETAlytics API token on the Zonecruncher sign-in page.
 
 If the connector is missing after import, check your organization’s custom connector permissions. [Perplexity custom plugin guide](https://www.perplexity.ai/help-center/en/articles/2026100802-create-or-upload-a-custom-plugin)
